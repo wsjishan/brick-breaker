@@ -2,6 +2,8 @@
 
 Minimal 2D Brick Breaker in C++ with OpenGL.
 
+![Gameplay](gameplay.jpg)
+
 ## Build
 
 macOS:
