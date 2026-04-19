@@ -1,0 +1,7 @@
+# Executables
+*.exe
+*.out
+brick_breaker
+
+# Build directories
+build/
